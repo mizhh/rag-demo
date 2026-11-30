@@ -1,0 +1,10 @@
+Apache Kafka is a distributed event streaming platform.
+Producers write messages to topics, and consumers read them from topics.
+A topic is split into partitions. Message order is only guaranteed inside a single partition.
+Consumers belong to consumer groups, and each partition is read by one consumer in the group.
+Each consumer tracks its position in a partition with an offset.
+Committing the offset after processing gives at-least-once delivery, so consumers should handle duplicates.
+Kafka is useful when systems should be decoupled and events must be replayed later.
+A synchronous REST call is simpler when the caller needs an answer immediately.
+A dead-letter topic is a common pattern for messages that repeatedly fail processing.
+In my example project, a consumer retries 3 times before the message goes to the dead-letter topic orders.dlq.

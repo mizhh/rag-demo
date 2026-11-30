@@ -1,0 +1,10 @@
+Spring Boot is a Java framework that makes it fast to build production-ready applications.
+Starter dependencies bundle the libraries needed for a use case, such as web or data access.
+Auto-configuration sets up sensible defaults based on the libraries on the classpath.
+An embedded web server, Tomcat by default, lets the app run as a single jar file.
+Settings live in application.properties or application.yml, and profiles separate dev from production.
+In a microservice architecture, each service has its own responsibility and its own deployment.
+Spring Boot Actuator adds endpoints for health checks and metrics.
+Unit tests cover single classes, and integration tests start the application context.
+Docker images make deployment of a Spring Boot service repeatable.
+In my example service, the health endpoint is /actuator/health and it runs on the separate management port 8081.

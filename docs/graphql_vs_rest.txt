@@ -1,0 +1,10 @@
+REST exposes many endpoints, each returning a fixed data shape for a resource.
+GraphQL exposes usually one endpoint, and the client states exactly which fields it wants.
+This avoids over-fetching, where too much data is returned, and under-fetching, where several calls are needed.
+GraphQL has a typed schema that serves as documentation and a contract between client and server.
+REST works well with standard HTTP caching and is simple to understand and monitor.
+GraphQL needs more care with caching and with expensive queries.
+A known GraphQL problem is the N+1 query problem, where nested fields trigger many database calls.
+Limiting query depth or complexity protects the server from very expensive queries.
+GraphQL suits clients with different data needs, such as web and mobile apps.
+In my example API, the maximum query depth is limited to 5 levels.

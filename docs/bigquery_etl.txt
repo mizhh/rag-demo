@@ -1,0 +1,10 @@
+BigQuery is Google Cloud's serverless data warehouse that is queried with SQL.
+Data is stored in columns, which makes analytical queries over large tables efficient.
+ETL means extract, transform, load, so data is cleaned before it reaches the warehouse.
+ELT loads the raw data first and transforms it inside the warehouse with SQL.
+Load jobs bring batches of files into tables, and streaming inserts add rows continuously.
+Partitioning a table, for example by day, reduces the amount of data a query scans.
+Clustering sorts data by chosen columns to speed up filtered queries.
+With on-demand pricing, queries are billed by the amount of data they process.
+Pipelines should be tested, for example by checking row counts and null values after each load.
+In my example pipeline, a load job runs every night at 02:00 into a table partitioned by day.
